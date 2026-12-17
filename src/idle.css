@@ -1,0 +1,10 @@
+.idle-stage{display:grid;place-items:center;background:#000;border:1px solid #00E5FF33;border-radius:24px;padding:24px;overflow:hidden}
+.idle-character{width:min(320px,80vw);height:auto;filter:drop-shadow(0 0 24px #00E5FF55);animation:idle-bounce .697s cubic-bezier(.22,1,.36,1) infinite alternate;transform-origin:50% 100%}
+.idle-stage[data-state="wave"] .idle-character{animation:idle-wave .6s ease-in-out infinite alternate}
+.idle-stage[data-state="rap"] .idle-character{animation:idle-rap .348s cubic-bezier(.22,1,.36,1) infinite alternate}
+.idle-stage[data-state="sleep"] .idle-character{animation:idle-sleep 2.4s ease-in-out infinite alternate}
+@keyframes idle-bounce{from{transform:translateY(0) scale(1)}to{transform:translateY(-10px) scale(1.015)}}
+@keyframes idle-wave{from{transform:rotate(-3deg)}to{transform:rotate(3deg) translateY(-6px)}}
+@keyframes idle-rap{from{transform:translateY(0) rotate(-1.5deg)}to{transform:translateY(-14px) rotate(1.5deg)}}
+@keyframes idle-sleep{from{transform:translateY(0) rotate(-1deg);opacity:.92}to{transform:translateY(4px) rotate(1deg);opacity:1}}
+@media (prefers-reduced-motion:reduce){.idle-character{animation:none}}
