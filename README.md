@@ -2,7 +2,7 @@
 
 Open animation project for **IDLE**, the cartoon character of Nepali rapper
 **JHALLU / Jhallu Bro** (Chitwan, Nepal) — founder of Classical Hip-Hop:
-raga / taan + tabla / taal + rap.
+.
 
 Everyone is welcome to improve the animation: smoother motion, new poses,
 expressions, rigs, stickers, web / SVG / canvas versions, and tools.
